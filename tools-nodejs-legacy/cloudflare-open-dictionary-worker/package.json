@@ -20,7 +20,7 @@
     "@types/node-fetch": "^2.6.11",
     "@vighnesh153/tsconfig": "*",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.2",
+    "vitest": "^4.1.8",
     "wrangler": "3.80.2"
   }
 }
